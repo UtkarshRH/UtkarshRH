@@ -67,6 +67,10 @@
 
   <!-- Repo Stars & Commits -->
   <img src="https://github-readme-stats.vercel.app/api?username=UtkarshRH&show_icons=true&count_private=true&theme=radical" alt="GitHub Stats" />
+
+  <!-- GitHub Streak -->
+  <br/>
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=UtkarshRH&theme=radical" alt="GitHub Streak" width="100%" />
 </p>
 
 <p align="center">
