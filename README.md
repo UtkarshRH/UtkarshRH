@@ -1,9 +1,8 @@
 <p align="center">
   <img
-    src="https://avatars.githubusercontent.com/u/103624983?v=4"
-    alt="Utkarsh Harshe"
-    width="150"
-    height="150"
+    src="./assets/utkarsh_github_banner.png"
+    width="100%"
+    alt="Utkarsh Harshe - Full Stack Developer"
   />
 </p>
 
