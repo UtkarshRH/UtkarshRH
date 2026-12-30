@@ -2,7 +2,8 @@
   <img
     src="https://avatars.githubusercontent.com/u/103624983?v=4"
     alt="Utkarsh Harshe"
-    width="100%"
+    width="150"
+    height="150"
   />
 </p>
 
